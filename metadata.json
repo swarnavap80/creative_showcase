@@ -1,0 +1,8 @@
+
+{
+  "name": "Creative Showcase",
+  "description": "A high-end digital gallery for artists to upload, showcase, and discover artwork with AI-powered tagging and descriptions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
